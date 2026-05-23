@@ -1,0 +1,10 @@
+services:
+  nomandi-finance:
+    build: .
+    ports:
+      - "8787:8787"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - NODE_ENV=production
+      - PORT=8787
